@@ -2,7 +2,13 @@
 
 ## Overview
 
-This is a modern, responsive portfolio website built for a Data Science and Full Stack Developer. The application showcases a professional presence with sections for about, skills, projects, and contact information. It's built using React with TypeScript on the frontend and Express.js on the backend, featuring a clean, tech-focused design with smooth animations and a contact form functionality.
+This is a modern, responsive portfolio website built for a Data Science and Full Stack Developer. The application showcases a professional presence with sections for about, skills, projects, achievements, research, and contact information. It's built using React with TypeScript on the frontend and Express.js on the backend, featuring a clean, tech-focused design with smooth animations and a contact form functionality.
+
+### Recent Changes (January 2025)
+- Added Achievements section displaying awards and recognitions with icons and descriptions
+- Added Research section showcasing published papers, ongoing research, and publication statistics
+- Updated navigation to include new sections (Achievements and Research)
+- Enhanced portfolio with academic and professional accomplishments display
 
 ## User Preferences
 

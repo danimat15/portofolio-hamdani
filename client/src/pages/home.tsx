@@ -3,6 +3,8 @@ import Hero from "@/components/hero";
 import About from "@/components/about";
 import Skills from "@/components/skills";
 import Projects from "@/components/projects";
+import Achievements from "@/components/achievements";
+import Research from "@/components/research";
 import Contact from "@/components/contact";
 import Footer from "@/components/footer";
 
@@ -14,6 +16,8 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
+      <Achievements />
+      <Research />
       <Contact />
       <Footer />
     </div>

@@ -48,6 +48,18 @@ export default function Navigation() {
                 Projects
               </button>
               <button 
+                onClick={() => scrollToSection("achievements")}
+                className="hover:text-blue-400 transition-colors"
+              >
+                Achievements
+              </button>
+              <button 
+                onClick={() => scrollToSection("research")}
+                className="hover:text-blue-400 transition-colors"
+              >
+                Research
+              </button>
+              <button 
                 onClick={() => scrollToSection("contact")}
                 className="hover:text-blue-400 transition-colors"
               >
@@ -91,6 +103,18 @@ export default function Navigation() {
                 className="hover:text-blue-400 transition-colors text-left"
               >
                 Projects
+              </button>
+              <button 
+                onClick={() => scrollToSection("achievements")}
+                className="hover:text-blue-400 transition-colors text-left"
+              >
+                Achievements
+              </button>
+              <button 
+                onClick={() => scrollToSection("research")}
+                className="hover:text-blue-400 transition-colors text-left"
+              >
+                Research
               </button>
               <button 
                 onClick={() => scrollToSection("contact")}
