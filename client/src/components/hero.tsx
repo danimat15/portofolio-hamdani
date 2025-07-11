@@ -39,24 +39,6 @@ export default function Hero() {
                 Hubungi Saya
               </button>
             </div>
-            
-            {/* Additional Navigation Links */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mt-6">
-              <a 
-                href="/business"
-                className="bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500 hover:text-white px-6 py-2 rounded-lg font-medium transition-all inline-flex items-center justify-center"
-              >
-                <i className="fas fa-briefcase mr-2"></i>
-                Layanan Bisnis
-              </a>
-              <a 
-                href="/youtube"
-                className="bg-red-500/20 border border-red-500/30 text-red-400 hover:bg-red-500 hover:text-white px-6 py-2 rounded-lg font-medium transition-all inline-flex items-center justify-center"
-              >
-                <i className="fab fa-youtube mr-2"></i>
-                YouTube Channel
-              </a>
-            </div>
           </div>
           <div className="lg:w-1/2 relative">
             <div className="relative w-80 h-80 mx-auto float-animation">

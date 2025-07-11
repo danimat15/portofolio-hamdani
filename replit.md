@@ -4,12 +4,6 @@
 
 This is a modern, responsive portfolio website built for a Data Science and Full Stack Developer. The application showcases a professional presence with sections for about, skills, projects, and contact information. It's built using React with TypeScript on the frontend and Express.js on the backend, featuring a clean, tech-focused design with smooth animations and a contact form functionality.
 
-### Recent Changes (January 2025)
-- Added Business page showcasing professional services including Data Analytics Consulting, Custom Web Development, and Machine Learning Solutions
-- Added YouTube page featuring 3 educational channels: Data Science Tutorials, Full Stack Development, and Tech Career Journey
-- Updated navigation system with dynamic routing using wouter for seamless page transitions
-- Added direct links to business and YouTube pages from homepage hero section
-
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
