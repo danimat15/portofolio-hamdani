@@ -18,7 +18,7 @@ export default function Navigation() {
       <div className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           <div className="text-xl font-bold font-mono text-blue-400">
-            &lt;Portfolio/&gt;
+            &lt;Portfolio Hamdani/&gt;
           </div>
           
           {!isMobile ? (

@@ -23,7 +23,7 @@ export default function Hero() {
               <span className="text-cyan-400">Developer</span>
             </h1>
             <p className="text-xl text-slate-400 mb-8 max-w-2xl">
-              Menggabungkan kekuatan machine learning dengan pengembangan web modern untuk menciptakan solusi yang cerdas dan inovatif.
+              Menggabungkan kekuatan data dan machine learning dengan pengembangan aplikasi modern untuk menciptakan solusi yang cerdas dan inovatif.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <button 

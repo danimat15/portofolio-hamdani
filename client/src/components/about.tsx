@@ -5,7 +5,7 @@ export default function About() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-4">Tentang Saya</h2>
-            <p className="text-xl text-slate-400">Perjalanan saya dalam dunia teknologi</p>
+            <p className="text-xl text-slate-400">Perjalanan saya dalam dunia data dan teknologi</p>
           </div>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -20,20 +20,32 @@ export default function About() {
                 Saya adalah seorang developer yang passionate dengan <span className="text-blue-400 font-semibold">Data Science</span> dan <span className="text-purple-400 font-semibold">Full Stack Development</span>. Dengan pengalaman lebih dari 3 tahun, saya telah mengembangkan berbagai solusi teknologi yang menggabungkan kecerdasan buatan dengan pengembangan web modern.
               </p>
               <p className="text-lg text-slate-300 leading-relaxed">
-                Keahlian saya mencakup pengembangan model machine learning, analisis data, serta membangun aplikasi web yang scalable dan user-friendly. Saya selalu excited untuk mengeksplorasi teknologi baru dan menciptakan solusi yang memberikan impact positif.
+                Keahlian saya mencakup pengembangan model machine learning, deep learning, GenAI, analisis data, visualisasi data serta membangun aplikasi multiplatform yang scalable dan user-friendly. Saya selalu excited untuk mengeksplorasi teknologi baru dan menciptakan solusi yang memberikan impact positif.
               </p>
               <div className="flex flex-wrap gap-3 mt-6">
                 <div className="bg-blue-500/20 border border-blue-500/30 rounded-lg px-4 py-2">
                   <i className="fas fa-brain text-blue-400 mr-2"></i>
                   <span className="text-white">Machine Learning</span>
                 </div>
+                <div className="bg-blue-500/20 border border-blue-500/30 rounded-lg px-4 py-2">
+                  <i className="fas fa-gears text-blue-400 mr-2"></i>
+                  <span className="text-white">Deep Learning</span>
+                </div>
+                <div className="bg-blue-500/20 border border-blue-500/30 rounded-lg px-4 py-2">
+                  <i className="fas fa-wand-magic-sparkles text-blue-400 mr-2"></i>
+                  <span className="text-white">Generative AI</span>
+                </div>
                 <div className="bg-purple-500/20 border border-purple-500/30 rounded-lg px-4 py-2">
                   <i className="fas fa-laptop-code text-purple-400 mr-2"></i>
-                  <span className="text-white">Web Development</span>
+                  <span className="text-white">App Development</span>
                 </div>
                 <div className="bg-green-500/20 border border-green-500/30 rounded-lg px-4 py-2">
                   <i className="fas fa-chart-line text-green-400 mr-2"></i>
                   <span className="text-white">Data Analysis</span>
+                </div>
+                <div className="bg-green-500/20 border border-green-500/30 rounded-lg px-4 py-2">
+                  <i className="fas fa-chart-simple text-green-400 mr-2"></i>
+                  <span className="text-white">Data Visualization</span>
                 </div>
               </div>
             </div>
